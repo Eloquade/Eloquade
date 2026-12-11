@@ -14,8 +14,8 @@ ASSETS = Path(__file__).resolve().parent.parent / "assets"
 
 HEADER = {
     "name": "Lawrence Perez",
-    "tagline": "Odoo developer · AI automation · DevOps",
-    "meta": "Odoo 17–19 · n8n · RAG · Docker · Manila",
+    "tagline": "AI engineer · Odoo developer · DevOps",
+    "meta": "LLM agents · RAG · evals · Odoo 17–19 · n8n",
 }
 
 # Each flow card: 4 short steps, max ~42 characters so it reads at 375 px.
@@ -25,6 +25,12 @@ FLOWS = {
         "n8n dispatches the calls that are due",
         "Voice agent asks price, lead time, stock",
         "Transcript + quote land on the RFQ",
+    ],
+    "flow-stylist": [
+        "Vision LLM turns a photo into a profile",
+        "Six-term scorer ranks the whole catalogue",
+        "LLM re-ranks the shortlist, explains why",
+        "14-scenario eval suite gates CI",
     ],
     "flow-rag": [
         "Staff upload documents and videos",
@@ -95,6 +101,7 @@ def main():
     titles = {
         "flow-ai-caller": "How the Odoo AI supplier caller works",
         "flow-rag": "How the local RAG learning platform works",
+        "flow-stylist": "How the AI stylist retrieves, ranks and is evaluated",
         "flow-odoo-docker": "How the Dockerized Odoo 19 setup is promoted",
     }
     for mode, t in THEMES.items():

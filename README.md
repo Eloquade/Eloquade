@@ -2,18 +2,18 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Lawrence Perez — Odoo developer, AI automation and DevOps. Odoo 17 to 19, n8n, RAG, Docker. Based in Manila.">
+    <img src="assets/header-light.svg" width="100%" alt="Lawrence Perez — AI engineer, Odoo developer and DevOps. LLM agents, RAG, evals, Odoo 17 to 19, n8n.">
   </picture>
 </h1>
 
-I build Odoo modules that talk to the outside world — phone calls, SMS, LLMs
-and n8n flows — and I deploy and run them myself on Docker and Proxmox.
-Solution Specialist (Odoo / DevOps) at Golden Suntec Solutions, open to remote
-Odoo, DevOps and AI-automation work.
+I build LLM agents, RAG pipelines and the evals that keep them honest, and
+wire them into Odoo and n8n so they do real work. Solution Specialist (Odoo /
+DevOps) at Golden Suntec Solutions, open to remote AI-engineering, Odoo and
+DevOps roles.
 
 ## Selected work
 
-### AI supplier caller for Odoo 19
+### AI voice agent for Odoo 19 purchasing
 
 **Problem:** buyers lose hours phoning suppliers to chase RFQ prices and lead
 times.
@@ -33,6 +33,30 @@ LLM · Piper TTS · n8n
 </picture>
 
 Source: private repo `odoo_ai_caller`. Walkthrough or code review on request.
+
+### Vision-LLM stylist with retrieval and an eval suite
+
+**Problem:** letting an LLM pick products from a large catalogue fails
+quietly: items past the context window are never shown, picks can't be
+explained, and nobody notices when quality drops.
+
+**What I built:** a local vision LLM turns a customer photo into a colour and
+style profile. A six-term scorer ranks every in-stock item with an inspectable
+breakdown, and the LLM re-ranks the shortlist and writes the rationale. A
+14-scenario eval harness with deterministic graders (hallucination, stock,
+budget, safety) replays in CI and fails on regression against a recorded
+baseline.
+
+**Stack:** Python · FastAPI · Ollama (Qwen2.5-VL 3B) · Gemini fallback ·
+schema-constrained output · Docker Compose
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/flow-stylist-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/flow-stylist-light.svg">
+  <img src="assets/flow-stylist-light.svg" width="560" alt="Flow: 1, a vision LLM turns a photo into a profile. 2, a six-term scorer ranks the whole catalogue. 3, the LLM re-ranks the shortlist and explains why. 4, a 14-scenario eval suite gates CI.">
+</picture>
+
+Source: private repo `ai_fashion_stylist`. Walkthrough or code review on request.
 
 ### Local-first RAG learning platform
 
@@ -80,8 +104,8 @@ Source: private repo `odoo19`. Walkthrough or code review on request.
   <img src="https://skillicons.dev/icons?i=python%2Cjs%2Cts%2Cvue%2Cphp%2Cfastapi%2Cpostgres%2Cdocker%2Clinux%2Cbash%2Cgit&theme=light&perline=6" alt="Python, JavaScript, TypeScript, Vue, PHP, FastAPI, PostgreSQL, Docker, Linux, Bash, Git">
 </picture>
 
-Also: Odoo 17–19 (Community, Enterprise, SaaS) · n8n · pgvector · Ollama ·
-Asterisk · Proxmox / LXC · WireGuard
+Also: Ollama · Qwen2.5-VL · Gemini · pgvector · Whisper · Pipecat ·
+Odoo 17–19 (Community, Enterprise, SaaS) · n8n · Asterisk · Proxmox / LXC
 
 ## Contact
 
