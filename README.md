@@ -83,14 +83,6 @@ Source: private repo `odoo19`. Walkthrough or code review on request.
 Also: Odoo 17–19 (Community, Enterprise, SaaS) · n8n · pgvector · Ollama ·
 Asterisk · Proxmox / LXC · WireGuard
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats-light.svg" width="560" alt="GitHub activity card: contributions in the last 12 months and top languages, refreshed daily.">
-</picture>
-
 ## Contact
 
 - Email: [perez.lawrence08@gmail.com](mailto:perez.lawrence08@gmail.com)
