@@ -1,0 +1,5 @@
+# lychee config: check every link, including local asset paths.
+include_mail = false
+max_retries = 2
+timeout = 20
+accept = ["200..=299"]

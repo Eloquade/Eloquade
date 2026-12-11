@@ -1,0 +1,6 @@
+{
+  // GitHub profile READMEs need raw HTML for <picture> theme switching.
+  "MD033": { "allowed_elements": ["h1", "picture", "source", "img"] },
+  // Long image URLs and alt text cannot be wrapped.
+  "MD013": false
+}
